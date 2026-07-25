@@ -5,7 +5,7 @@ Shared client and server mods for the Rar Minecraft server.
 ## Required versions
 
 - Minecraft Java Edition 26.2
-- NeoForge 26.2.0.26-beta
+- NeoForge 26.2.0.32-beta
 
 ## Install
 
